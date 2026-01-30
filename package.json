@@ -1,26 +1,20 @@
 {
-  "name": "whatsapp-clone-backend",
+  "name": "cricket-live-dashboard",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "Live Cricket Dashboard with Socket.io and Puppeteer",
   "dependencies": {
-    "axios": "^1.8.4",
-    "bcryptjs": "^3.0.2",
-    "body-parser": "^2.2.0",
     "cors": "^2.8.5",
-    "dotenv": "^16.4.7",
     "express": "^4.21.2",
-    "http": "^0.0.1-security",
-    "jsonwebtoken": "^9.0.2",
-    "mongoose": "^8.13.1",
-    "react-router-dom": "^7.4.1",
-    "socket.io": "^4.8.1",
-    "socket.io-client": "^4.8.1"
+    "puppeteer": "^23.5.2",
+    "socket.io": "^4.8.1"
   }
 }
